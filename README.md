@@ -6,52 +6,65 @@ I'm passionate about transforming raw data into meaningful insights through data
 
 - 🎓 BCA Science student.
 - 📊 Interested in Data Analytics and Business Intelligence.
-- 🌱 Improving my skills in Python, SQL, Excel, Power BI and Tableau.
-- 💡 Enjoy working with datasets and creating interactive dashboards.
+- 🌱 Currently improving my skills in Python, SQL, Excel, Power BI and Tableau.
+- 💡 Enjoy creating interactive dashboards and working on practical projects.
 
 ---
 
 ## 🛠️ Technical Skills
 
-- **Data Analytics:** Microsoft Excel, SQL, Python
-- **Data Visualization:** Power BI, Tableau
-- **Programming:** Python, HTML, CSS, JavaScript, PHP
-- **Database:** MySQL
+| Category | Skills |
+|---|---|
+| Data Analytics | Excel, SQL, Python |
+| Data Visualization | Power BI, Tableau |
+| Programming | Python, HTML, CSS, JavaScript, PHP |
+| Database | MySQL |
+| Tools | VS Code, XAMPP |
 
 ---
 
-## 📊 Featured Projects
+## 📊 My Projects
 
-### 1. Excel – Sales Analysis Dashboard
-Created an interactive Excel dashboard to analyse sales performance using charts, KPIs and Pivot Tables.
+### 01. Excel Sales Analysis Dashboard
+Interactive Excel dashboard for analysing sales performance using Pivot Tables, charts and KPIs.
 
-### 2. Power BI – Starbucks Data Analysis
-Developed an interactive dashboard to explore Starbucks product data and identify business insights through visualizations.
+🔗 [View Project](https://github.com/PriyaShete14/Excel-Sales-Dashboard)
 
-### 3. Tableau – Electric Vehicle Analysis
-Built an interactive Tableau dashboard to analyse electric vehicle trends and explore key insights.
+### 02. Starbucks Data Analysis – Power BI
+Interactive Power BI dashboard exploring Starbucks product data through visualizations and KPIs.
 
-### 4. Saffron Trails – Perfume Website
-Designed a perfume e-commerce frontend website with an elegant interface using HTML, CSS and JavaScript.
+🔗 [View Project](https://github.com/PriyaShete14/Starbucks-PowerBI-Dashboard)
 
-### 5. Quick Bite – Smart Canteen Management System
-Developed a web-based food ordering system using HTML, CSS, JavaScript, PHP and MySQL as an academic group project.
+### 03. Electric Vehicle Analysis – Tableau
+Tableau dashboard exploring electric vehicle trends and data-driven insights.
+
+🔗 [View Project](https://github.com/PriyaShete14/Electric-Vehicle-Tableau-Analysis)
+
+### 04. Saffron Trails – Perfume Website
+An elegant perfume website frontend designed using HTML, CSS and JavaScript.
+
+🔗 [View Project](https://github.com/PriyaShete14/Saffron-Trails)
+
+### 05. Quick Bite – Smart Canteen Management System
+Academic group project developed using HTML, CSS, JavaScript, PHP and MySQL to simplify campus food ordering.
+
+🔗 [View Project](https://github.com/PriyaShete14/Quick-Bite-Smart-Canteen)
 
 ---
 
-## 🌐 My Portfolio
+## 🌐 Portfolio Website
 
-Explore my projects and dashboards:
+Explore my portfolio and projects:
 
-[Visit My Portfolio](https://PriyaShete14.github.io)
+🔗 [Visit My Portfolio](https://PriyaShete14.github.io)
 
 ---
 
 ## 📫 Connect With Me
 
-- **Email:** priyashete1408@gmail.com
-- **GitHub:** [PriyaShete14](https://github.com/PriyaShete14)
+- 📧 Email: priyashete1408@gmail.com
+- 💻 GitHub: [PriyaShete14](https://github.com/PriyaShete14)
 
 ---
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my GitHub profile!
